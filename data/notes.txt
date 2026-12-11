@@ -1,0 +1,5 @@
+Supplier contacts for December:
+Brightvale Dairy - orders@brightvale.example (ask for Dana)
+Northwind Bakery - sales@northwind.example
+Harbor Coffee - harbor.orders@harbor.example
+Reminder: Northwind reply-to is sales@northwind.example as well.
